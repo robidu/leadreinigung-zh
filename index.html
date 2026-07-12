@@ -1,160 +1,362 @@
 <!DOCTYPE html>
-<html lang="de-CH">
+<html lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mehr Abgabereinigungen für Ihre Firma – CHF 25 pro Lead | Kanton Zürich</title>
-<meta name="description" content="Qualifizierte Anfragen für Abgabereinigungen im Kanton Zürich, direkt auf Ihr WhatsApp. CHF 25 pro Lead. Kein Abo, keine Fixkosten, kein Risiko.">
-<style>
-:root{--navy:#0F1629;--navy2:#0B1220;--line:#1E2D44;--orange:#E8521A;--orange2:#FF6B35;--txt:#F8FAFC;--mut:#94A3B8;--dim:#64748B;--ok:#10B981}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--navy);color:var(--txt);line-height:1.6}
-.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
-a{color:inherit;text-decoration:none}
-.btn{display:inline-block;background:var(--orange);color:#fff;padding:14px 28px;border-radius:8px;font-weight:700;font-size:16px;border:none;cursor:pointer;transition:background .2s}
-.btn:hover{background:var(--orange2)}
-.btn-ghost{background:transparent;border:1px solid #334155;color:var(--mut);font-weight:500}
-.btn-ghost:hover{background:var(--line);color:var(--txt)}
-.eyebrow{font-size:12px;letter-spacing:.12em;font-weight:700;color:var(--orange);text-transform:uppercase}
-h1{font-size:clamp(30px,5vw,48px);line-height:1.15;font-weight:800;margin:14px 0 18px}
-h1 span{color:var(--orange)}
-h2{font-size:clamp(22px,3.5vw,30px);font-weight:800;margin-bottom:10px}
-.sub{font-size:18px;color:var(--mut);max-width:620px}
-section{padding:70px 0}
-.check{color:var(--ok);font-weight:700;margin-right:6px}
-header{padding:20px 0;border-bottom:1px solid var(--line)}
-header .wrap{display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:800;font-size:17px}
-.logo span{color:var(--orange)}
-.hero{padding:80px 0 60px}
-.hero-checks{display:flex;gap:22px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:var(--dim)}
-.stats{background:var(--navy2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 0}
-.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center}
-.stat b{display:block;font-size:30px;color:var(--orange);font-weight:800}
-.stat small{color:var(--dim);font-size:13px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:36px}
-.step .num{font-size:40px;font-weight:800;color:var(--line)}
-.step h3{font-size:18px;margin:6px 0 8px}
-.step p{color:var(--mut);font-size:15px}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;margin-top:36px;align-items:start}
-.price-card{background:var(--navy2);border:2px solid var(--orange);border-radius:14px;padding:32px}
-.price-card .p{font-size:44px;font-weight:800;margin:6px 0}
-.price-card .p small{font-size:16px;color:var(--dim);font-weight:400}
-.price-card ul{list-style:none;margin:18px 0 24px}
-.price-card li{padding:7px 0;font-size:15px}
-.roi{background:#06281E;border:1px solid #10B98140;border-radius:14px;padding:32px}
-.roi h3{color:#6EE7B7;margin-bottom:14px}
-.roi table{width:100%;font-size:15px;border-collapse:collapse}
-.roi td{padding:8px 0;border-bottom:1px solid #10B98125}
-.roi td:last-child{text-align:right;font-weight:700}
-.roi .total td{border:none;padding-top:14px;font-size:17px;color:#6EE7B7}
-.faq-item{border-bottom:1px solid var(--line);padding:20px 0}
-.faq-item h3{font-size:17px;margin-bottom:8px}
-.faq-item p{color:var(--mut);font-size:15px}
-.cta{background:var(--navy2);border-top:1px solid var(--line);text-align:center}
-form{max-width:460px;margin:28px auto 0;display:flex;flex-direction:column;gap:12px}
-input,select{background:var(--line);border:1px solid #334155;border-radius:8px;padding:14px 16px;color:var(--txt);font-size:15px;width:100%}
-input::placeholder{color:var(--dim)}
-input:focus,select:focus{outline:2px solid var(--orange);border-color:var(--orange)}
-.fine{font-size:12px;color:var(--dim);margin-top:14px}
-footer{padding:30px 0;border-top:1px solid var(--line);color:var(--dim);font-size:13px;text-align:center}
-@media(max-width:640px){section{padding:50px 0}.hero{padding:56px 0 44px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Der erste Lead gratis – Abgabereinigungs-Anfragen für Ihre Firma | Kanton Zürich</title>
+  <meta name="description" content="Qualifizierte Abgabereinigungs-Anfragen im Kanton Zürich, direkt auf Ihr WhatsApp. Der erste Lead gratis. Danach CHF 25 pro Lead. Kein Abo, keine Fixkosten.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #1a2340;
+      line-height: 1.6;
+      background: #fff;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: #1a2340;
+      color: white;
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { font-weight: 700; font-size: 20px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #ff6b1a;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background 0.2s;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    .btn:hover { background: #e55a0f; }
+    .btn-secondary {
+      background: transparent;
+      color: #1a2340;
+      border: 2px solid #1a2340;
+      padding: 10px 22px;
+    }
+    .btn-secondary:hover { background: #1a2340; color: white; }
+
+    .hero {
+      padding: 80px 0 60px;
+      background: linear-gradient(135deg, #f5f7fb 0%, #ffffff 100%);
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      background: #fff3ec;
+      color: #ff6b1a;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: 48px;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      color: #1a2340;
+    }
+    .subhead {
+      font-size: 19px;
+      max-width: 700px;
+      margin: 0 auto 32px;
+      color: #4a5578;
+    }
+    .subhead strong { color: #1a2340; }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .checkmarks {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: #4a5578;
+    }
+    .checkmarks span::before {
+      content: "✓ ";
+      color: #22a06b;
+      font-weight: 700;
+    }
+
+    .stats {
+      background: #1a2340;
+      color: white;
+      padding: 40px 0;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      text-align: center;
+    }
+    .stat-num {
+      font-size: 36px;
+      font-weight: 700;
+      color: #ff6b1a;
+      display: block;
+    }
+    .stat-label { font-size: 14px; opacity: 0.85; }
+
+    section { padding: 70px 0; }
+    section.alt { background: #f5f7fb; }
+    .section-tag {
+      color: #ff6b1a;
+      font-weight: 600;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-align: center;
+      display: block;
+      margin-bottom: 12px;
+    }
+    h2 {
+      font-size: 34px;
+      text-align: center;
+      margin-bottom: 50px;
+      color: #1a2340;
+    }
+
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    .step {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(26,35,64,0.05);
+    }
+    .step-num {
+      font-size: 14px;
+      color: #ff6b1a;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .step h3 { font-size: 20px; margin-bottom: 12px; }
+    .step p { color: #4a5578; font-size: 15px; }
+
+    .offer-box {
+      background: white;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 40px;
+      border-radius: 12px;
+      border: 2px solid #ff6b1a;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(255,107,26,0.1);
+    }
+    .offer-box .price {
+      font-size: 48px;
+      font-weight: 700;
+      color: #22a06b;
+      margin: 10px 0;
+    }
+    .offer-box .price-sub {
+      color: #4a5578;
+      margin-bottom: 24px;
+      font-size: 15px;
+    }
+    .offer-box ul {
+      list-style: none;
+      text-align: left;
+      margin-bottom: 28px;
+    }
+    .offer-box ul li {
+      padding: 8px 0;
+      padding-left: 28px;
+      position: relative;
+    }
+    .offer-box ul li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #22a06b;
+      font-weight: 700;
+    }
+
+    .faq-item {
+      background: white;
+      padding: 24px 28px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      box-shadow: 0 1px 4px rgba(26,35,64,0.04);
+    }
+    .faq-item h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      color: #1a2340;
+    }
+    .faq-item p { color: #4a5578; font-size: 15px; }
+
+    .contact-section {
+      background: #1a2340;
+      color: white;
+      padding: 70px 0;
+      text-align: center;
+    }
+    .contact-section h2 { color: white; margin-bottom: 16px; }
+    .contact-section > .container > p {
+      max-width: 600px;
+      margin: 0 auto 32px;
+      opacity: 0.9;
+    }
+    .form-wrap {
+      max-width: 620px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      min-height: 640px;
+    }
+    .form-wrap iframe {
+      width: 100%;
+      border: none;
+      display: block;
+    }
+    .contact-footer-note {
+      margin-top: 20px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    footer {
+      background: #0f172e;
+      color: #94a3c8;
+      padding: 30px 0;
+      text-align: center;
+      font-size: 14px;
+    }
+    footer a { color: #94a3c8; text-decoration: none; margin: 0 8px; }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 34px; }
+      h2 { font-size: 26px; }
+      .steps { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: 1fr; gap: 20px; }
+      .stat-num { font-size: 30px; }
+      .hero { padding: 50px 0 40px; }
+      section { padding: 50px 0; }
+    }
+  </style>
 </head>
 <body>
 
 <header>
-  <div class="wrap">
-    <div class="logo">Lead<span>Reinigung</span>.ch</div>
-    <a href="#kontakt" class="btn" style="padding:10px 20px;font-size:14px">Leads erhalten</a>
+  <div class="container">
+    <div class="logo">LeadReinigung.ch</div>
+    <a href="#kontakt" class="btn">Gratis-Lead anfragen</a>
   </div>
 </header>
 
 <section class="hero">
-  <div class="wrap">
-    <div class="eyebrow">Abgabereinigung · Kanton Zürich · Pay per Lead</div>
-    <h1>Mehr Aufträge.<br><span>Kein Abo. Kein Risiko.</span></h1>
-    <p class="sub">Wir schalten Google-Werbung für Abgabereinigungen im Kanton Zürich und senden Ihnen qualifizierte Anfragen direkt auf WhatsApp. Sie zahlen nur <strong style="color:var(--txt)">CHF 25 pro echtem Lead</strong> – nichts sonst.</p>
-    <div style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap">
-      <a href="#kontakt" class="btn">Jetzt Leads erhalten →</a>
-      <a href="#preis" class="btn btn-ghost">Preis & Rechnung ansehen</a>
+  <div class="container">
+    <span class="tag">Abgabereinigung · Kanton Zürich · Pay per Lead</span>
+    <h1>Ihr erster Lead ist gratis.<br>Kein Abo. Kein Risiko.</h1>
+    <p class="subhead">
+      Wir schalten Google-Werbung für Abgabereinigungen im Kanton Zürich und senden qualifizierte Anfragen direkt auf Ihr WhatsApp. <strong>Der erste Lead ist komplett gratis.</strong> Überzeugt Sie die Qualität, zahlen Sie danach CHF 25 pro Lead – nichts sonst.
+    </p>
+    <div class="cta-row">
+      <a href="#kontakt" class="btn">Jetzt Gratis-Lead sichern →</a>
+      <a href="#so-funktioniert" class="btn btn-secondary">So funktioniert es</a>
     </div>
-    <div class="hero-checks">
-      <span><span class="check">✓</span>Nur Zürich & Umgebung</span>
-      <span><span class="check">✓</span>Name + Telefon + Umzugsdatum + Zimmerzahl</span>
-      <span><span class="check">✓</span>Start innert 48 Stunden</span>
+    <div class="checkmarks">
+      <span>Nur Kanton Zürich</span>
+      <span>Kein Vertrag, keine Fixkosten</span>
+      <span>Start innert 48 Stunden</span>
     </div>
   </div>
 </section>
 
-<div class="stats">
-  <div class="wrap">
-    <div class="stat"><b>CHF 25</b><small>pro qualifiziertem Lead</small></div>
-    <div class="stat"><b>820'000</b><small>Umzüge pro Jahr in der Schweiz</small></div>
-    <div class="stat"><b>Ø 2–4</b><small>Leads pro Tag möglich</small></div>
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div>
+        <span class="stat-num">Gratis</span>
+        <span class="stat-label">Erster Lead – zum Testen</span>
+      </div>
+      <div>
+        <span class="stat-num">CHF 25</span>
+        <span class="stat-label">Pro qualifiziertem Lead danach</span>
+      </div>
+      <div>
+        <span class="stat-num">Ø 2–4</span>
+        <span class="stat-label">Leads pro Tag möglich</span>
+      </div>
+    </div>
   </div>
-</div>
+</section>
 
-<section>
-  <div class="wrap">
-    <div class="eyebrow">So funktioniert es</div>
+<section id="so-funktioniert">
+  <div class="container">
+    <span class="section-tag">So funktioniert es</span>
     <h2>Von der Google-Suche zu Ihrem Auftrag – in 3 Schritten</h2>
     <div class="steps">
       <div class="step">
-        <div class="num">01</div>
+        <div class="step-num">01</div>
         <h3>Wir schalten die Werbung</h3>
-        <p>Google Ads auf hochintentionale Suchbegriffe wie «Abgabereinigung Zürich». Die Leute haben einen Kündigungstermin und müssen handeln – das sind keine kalten Kontakte.</p>
+        <p>Google Ads auf hochintentionale Suchbegriffe wie «Abgabereinigung Zürich». Die Leute haben einen Kündigungstermin und müssen handeln – keine kalten Kontakte.</p>
       </div>
       <div class="step">
-        <div class="num">02</div>
+        <div class="step-num">02</div>
         <h3>Anfrage kommt rein</h3>
-        <p>Jeder Lead enthält Name, Telefonnummer, fixes Umzugsdatum, PLZ und Zimmerzahl. Unvollständige Anfragen werden aussortiert – Sie zahlen nur für Qualität.</p>
+        <p>Jeder Lead enthält Name, Telefonnummer, fixes Umzugsdatum, PLZ und Zimmerzahl. Unvollständige Anfragen aussortiert – Sie erhalten nur Qualität.</p>
       </div>
       <div class="step">
-        <div class="num">03</div>
+        <div class="step-num">03</div>
         <h3>Lead direkt auf Ihr WhatsApp</h3>
-        <p>Innert Sekunden auf Ihrem Handy. Sie rufen an, stellen die Offerte und gewinnen den Auftrag. Durchschnittlicher Auftragswert: CHF 400–700.</p>
+        <p>Innert Sekunden auf Ihrem Handy. Sie rufen an, stellen die Offerte, gewinnen den Auftrag. Ø Auftragswert: CHF 400–700.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="preis" style="padding-top:0">
-  <div class="wrap">
-    <div class="eyebrow">Preis</div>
-    <h2>Ein Preis. Keine Überraschungen.</h2>
-    <div class="grid2">
-      <div class="price-card">
-        <div class="eyebrow">Pay per Lead</div>
-        <div class="p">CHF 25 <small>/ Lead</small></div>
-        <ul>
-          <li><span class="check">✓</span>Name, Telefon, Umzugsdatum</li>
-          <li><span class="check">✓</span>PLZ + Zimmerzahl inklusive</li>
-          <li><span class="check">✓</span>Lead-Ersatz, wenn niemand erreichbar</li>
-          <li><span class="check">✓</span>Kein Abo, keine Mindestlaufzeit</li>
-          <li><span class="check">✓</span>Jederzeit pausierbar</li>
-        </ul>
-        <a href="#kontakt" class="btn" style="width:100%;text-align:center">Mit 10 Leads testen</a>
-      </div>
-      <div class="roi">
-        <h3>Beispielrechnung</h3>
-        <table>
-          <tr><td>10 Leads</td><td>CHF 250</td></tr>
-          <tr><td>Davon Aufträge (konservativ 30%)</td><td>3 Aufträge</td></tr>
-          <tr><td>Ø Auftragswert Abgabereinigung</td><td>CHF 500</td></tr>
-          <tr class="total"><td>Ihr Umsatz</td><td>CHF 1'500</td></tr>
-          <tr class="total"><td>Return on Investment</td><td>6×</td></tr>
-        </table>
-      </div>
+<section class="alt">
+  <div class="container">
+    <span class="section-tag">Das Angebot</span>
+    <h2>Ein gratis Lead. Danach entscheiden Sie.</h2>
+    <div class="offer-box">
+      <p class="price-sub">Erster Lead:</p>
+      <div class="price">CHF 0</div>
+      <p class="price-sub">Danach: CHF 25 pro qualifiziertem Lead. Kein Abo.</p>
+      <ul>
+        <li>Name, Telefon, Umzugsdatum – vollständig geprüft</li>
+        <li>PLZ + Zimmerzahl inklusive</li>
+        <li>Lead-Ersatz, wenn niemand erreichbar</li>
+        <li>Keine Vertragsbindung, jederzeit pausierbar</li>
+        <li>Wöchentliche Sammelrechnung (TWINT oder Banküberweisung)</li>
+      </ul>
+      <a href="#kontakt" class="btn">Gratis-Lead anfragen →</a>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="eyebrow">Häufige Fragen</div>
+<section>
+  <div class="container">
+    <span class="section-tag">Häufige Fragen</span>
     <h2>Was Reinigungsfirmen uns fragen</h2>
-    <div style="margin-top:20px">
+    <div style="max-width: 780px; margin: 0 auto;">
+      <div class="faq-item">
+        <h3>Wirklich gratis – wo ist der Haken?</h3>
+        <p>Kein Haken. Wir wollen, dass Sie die Qualität ohne Risiko testen können. Der erste Lead ist geschenkt. Gefällt er Ihnen nicht, hören wir auf. Gefällt er Ihnen, zahlen Sie ab dem zweiten Lead CHF 25 pro Anfrage.</p>
+      </div>
       <div class="faq-item">
         <h3>Was, wenn ein Lead nichts taugt?</h3>
         <p>Erreichen Sie eine Person innert 48 Stunden trotz mehrerer Versuche nicht, ersetzen wir den Lead kostenlos. Falsche Nummern werden nie verrechnet.</p>
@@ -165,49 +367,48 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--dim);font-siz
       </div>
       <div class="faq-item">
         <h3>Gibt es eine Vertragsbindung?</h3>
-        <p>Nein. Sie starten mit einem Testpaket von 10 Leads. Danach entscheiden Sie von Woche zu Woche, ob und wie viele Leads Sie wollen.</p>
+        <p>Nein. Kein Abo, keine Mindestabnahme. Sie entscheiden von Woche zu Woche, ob und wie viele Leads Sie wollen.</p>
       </div>
       <div class="faq-item">
-        <h3>Wie schnell kommen die ersten Anfragen?</h3>
-        <p>Die Kampagne ist innert 48 Stunden live. Erste Leads treffen in der Regel innerhalb der ersten 2–3 Tage ein.</p>
+        <h3>Wie schnell kommt der erste Lead?</h3>
+        <p>Nach Ihrer Anfrage aktivieren wir die Kampagne innert 48 Stunden. Erste Leads treffen in der Regel innerhalb der ersten 2–3 Tage ein.</p>
       </div>
       <div class="faq-item">
-        <h3>Wie bezahle ich?</h3>
-        <p>Wöchentliche Sammelrechnung per E-Mail (TWINT oder Banküberweisung). Sie zahlen nur die tatsächlich gelieferten Leads.</p>
+        <h3>Wie bezahle ich (ab Lead 2)?</h3>
+        <p>Wöchentliche Sammelrechnung per E-Mail. TWINT oder Banküberweisung. Sie zahlen nur die tatsächlich gelieferten und angenommenen Leads.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="cta" id="kontakt">
-  <div class="wrap">
-    <div class="eyebrow">Kostenloses Erstgespräch</div>
-    <h2>Bereit für mehr Aufträge?</h2>
-    <p class="sub" style="margin:0 auto">Tragen Sie sich ein – wir melden uns innert 24 Stunden mit den Details zum Testpaket.</p>
-    <!-- OPTION A: Replace this form's action with your Tally.so form URL, or embed Tally directly -->
-    <form action="#" method="POST" onsubmit="alert('Formular mit Tally.so oder Formspree verbinden'); return false;">
-      <input type="text" name="firma" placeholder="Firmenname" required>
-      <input type="text" name="name" placeholder="Ihr Name" required>
-      <input type="tel" name="whatsapp" placeholder="WhatsApp-Nummer" required>
-      <select name="gebiet" required>
-        <option value="" disabled selected>Ihr Einzugsgebiet</option>
-        <option>Zürich Stadt</option>
-        <option>Winterthur</option>
-        <option>Zürcher Oberland</option>
-        <option>Zürcher Unterland</option>
-        <option>Ganzer Kanton Zürich</option>
-      </select>
-      <button type="submit" class="btn">Testpaket anfragen →</button>
-    </form>
-    <p class="fine">Kein Abo · Keine Fixkosten · Antwort innert 24h</p>
+<section id="kontakt" class="contact-section">
+  <div class="container">
+    <span class="section-tag" style="color: #ff6b1a;">Gratis-Lead anfragen</span>
+    <h2>Bereit für Ihren ersten Lead – gratis?</h2>
+    <p>Tragen Sie sich ein – wir melden uns innert 24 Stunden mit den Details zum Gratis-Lead. Keine Verpflichtung, kein Abo, keine Fixkosten.</p>
+    <div class="form-wrap">
+      <iframe
+        id="JotFormIFrame-261896004551054"
+        title="Gratis-Lead anfragen"
+        allow="geolocation; microphone; camera; fullscreen"
+        src="https://form.jotform.com/261896004551054"
+        frameborder="0"
+        scrolling="no"
+        style="min-width:100%; max-width:100%; height:640px; border:none;">
+      </iframe>
+    </div>
+    <p class="contact-footer-note">Kein Abo · Keine Fixkosten · Antwort innert 24h</p>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">
-    LeadReinigung.ch · Zürich · <a href="mailto:hallo@leadreinigung.ch" style="color:var(--mut)">hallo@leadreinigung.ch</a> · Impressum · Datenschutz
+  <div class="container">
+    LeadReinigung.ch · Zürich · <a href="mailto:hallo@leadreinigung.ch">hallo@leadreinigung.ch</a> · <a href="#">Impressum</a> · <a href="#">Datenschutz</a>
   </div>
 </footer>
+
+<script src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
+<script>window.jotformEmbedHandler("iframe[id='JotFormIFrame-261896004551054']", "https://form.jotform.com")</script>
 
 </body>
 </html>
