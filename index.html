@@ -1,414 +1,740 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Der erste Lead gratis – Abgabereinigungs-Anfragen für Ihre Firma | Kanton Zürich</title>
-  <meta name="description" content="Qualifizierte Abgabereinigungs-Anfragen im Kanton Zürich, direkt auf Ihr WhatsApp. Der erste Lead gratis. Danach CHF 25 pro Lead. Kein Abo, keine Fixkosten.">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: #1a2340;
-      line-height: 1.6;
-      background: #fff;
-    }
-    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
-    header {
-      background: #1a2340;
-      color: white;
-      padding: 16px 0;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    header .container {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .logo { font-weight: 700; font-size: 20px; }
-    .btn {
-      display: inline-block;
-      padding: 12px 24px;
-      background: #ff6b1a;
-      color: white;
-      text-decoration: none;
-      border-radius: 6px;
-      font-weight: 600;
-      transition: background 0.2s;
-      border: none;
-      cursor: pointer;
-      font-size: 15px;
-    }
-    .btn:hover { background: #e55a0f; }
-    .btn-secondary {
-      background: transparent;
-      color: #1a2340;
-      border: 2px solid #1a2340;
-      padding: 10px 22px;
-    }
-    .btn-secondary:hover { background: #1a2340; color: white; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeadReinigung — Endreinigungs-Anfragen exklusiv für Ihre Firma | Kanton Zürich</title>
+<meta name="description" content="Wir schalten die Google-Werbung für Endreinigungen im Kanton Zürich. Sie bekommen qualifizierte Anfragen mit Umzugsdatum, Adresse und Zimmerzahl exklusiv auf Ihr Handy. Erster Lead gratis, danach CHF 35 pro Anfrage.">
 
-    .hero {
-      padding: 80px 0 60px;
-      background: linear-gradient(135deg, #f5f7fb 0%, #ffffff 100%);
-      text-align: center;
-    }
-    .tag {
-      display: inline-block;
-      background: #fff3ec;
-      color: #ff6b1a;
-      padding: 6px 14px;
-      border-radius: 20px;
-      font-size: 13px;
-      font-weight: 600;
-      margin-bottom: 24px;
-    }
-    h1 {
-      font-size: 48px;
-      line-height: 1.15;
-      margin-bottom: 20px;
-      color: #1a2340;
-    }
-    .subhead {
-      font-size: 19px;
-      max-width: 700px;
-      margin: 0 auto 32px;
-      color: #4a5578;
-    }
-    .subhead strong { color: #1a2340; }
-    .cta-row {
-      display: flex;
-      gap: 12px;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin-bottom: 32px;
-    }
-    .checkmarks {
-      display: flex;
-      gap: 30px;
-      justify-content: center;
-      flex-wrap: wrap;
-      font-size: 14px;
-      color: #4a5578;
-    }
-    .checkmarks span::before {
-      content: "✓ ";
-      color: #22a06b;
-      font-weight: 700;
-    }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
-    .stats {
-      background: #1a2340;
-      color: white;
-      padding: 40px 0;
-    }
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 30px;
-      text-align: center;
-    }
-    .stat-num {
-      font-size: 36px;
-      font-weight: 700;
-      color: #ff6b1a;
-      display: block;
-    }
-    .stat-label { font-size: 14px; opacity: 0.85; }
+<style>
+:root{
+  --ink:#0E2A24;
+  --pine:#16463A;
+  --moss:#2F6B54;
+  --paper:#F4F6F1;
+  --card:#FFFFFF;
+  --brass:#E6A417;
+  --brass-deep:#C08807;
+  --muted:#4A5A54;
+  --muted-soft:#7C8B84;
+  --line:rgba(14,42,36,.12);
+  --line-strong:rgba(14,42,36,.22);
+  --line-light:rgba(255,255,255,.14);
+  --ok:#2F9E6B;
+  --shadow-sm:0 1px 2px rgba(14,42,36,.06),0 4px 14px rgba(14,42,36,.05);
+  --shadow-md:0 12px 40px rgba(14,42,36,.14);
+  --shadow-lg:0 24px 70px rgba(14,42,36,.22);
+  --r:14px;
+  --r-lg:22px;
+}
 
-    section { padding: 70px 0; }
-    section.alt { background: #f5f7fb; }
-    .section-tag {
-      color: #ff6b1a;
-      font-weight: 600;
-      font-size: 14px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      text-align: center;
-      display: block;
-      margin-bottom: 12px;
-    }
-    h2 {
-      font-size: 34px;
-      text-align: center;
-      margin-bottom: 50px;
-      color: #1a2340;
-    }
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"IBM Plex Sans",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
 
-    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
-    .step {
-      background: white;
-      padding: 30px;
-      border-radius: 10px;
-      box-shadow: 0 2px 10px rgba(26,35,64,0.05);
-    }
-    .step-num {
-      font-size: 14px;
-      color: #ff6b1a;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-    .step h3 { font-size: 20px; margin-bottom: 12px; }
-    .step p { color: #4a5578; font-size: 15px; }
+h1,h2,h3,.display{font-family:"Archivo",sans-serif;letter-spacing:-.02em;line-height:1.04}
+.eyebrow{
+  font-family:"IBM Plex Mono",monospace;
+  font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--moss);
+}
+.mono{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
 
-    .offer-box {
-      background: white;
-      max-width: 600px;
-      margin: 0 auto;
-      padding: 40px;
-      border-radius: 12px;
-      border: 2px solid #ff6b1a;
-      text-align: center;
-      box-shadow: 0 4px 20px rgba(255,107,26,0.1);
-    }
-    .offer-box .price {
-      font-size: 48px;
-      font-weight: 700;
-      color: #22a06b;
-      margin: 10px 0;
-    }
-    .offer-box .price-sub {
-      color: #4a5578;
-      margin-bottom: 24px;
-      font-size: 15px;
-    }
-    .offer-box ul {
-      list-style: none;
-      text-align: left;
-      margin-bottom: 28px;
-    }
-    .offer-box ul li {
-      padding: 8px 0;
-      padding-left: 28px;
-      position: relative;
-    }
-    .offer-box ul li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: #22a06b;
-      font-weight: 700;
-    }
+.btn{
+  --bg:var(--brass);--fg:var(--ink);
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:"Archivo",sans-serif;font-weight:700;font-size:15px;
+  letter-spacing:-.01em;
+  background:var(--bg);color:var(--fg);
+  padding:14px 22px;border-radius:100px;border:1.5px solid transparent;
+  text-decoration:none;cursor:pointer;
+  transition:transform .18s cubic-bezier(.2,.7,.3,1),box-shadow .18s,background .18s;
+  box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 6px 18px rgba(230,164,23,.28);
+}
+.btn:hover{background:var(--brass-deep);transform:translateY(-2px);box-shadow:0 12px 26px rgba(230,164,23,.36)}
+.btn:active{transform:translateY(0)}
+.btn .arw{transition:transform .18s}
+.btn:hover .arw{transform:translateX(3px)}
+.btn-ghost{--bg:transparent;--fg:var(--ink);border-color:var(--line-strong);box-shadow:none}
+.btn-ghost:hover{background:rgba(14,42,36,.05);border-color:var(--ink);transform:translateY(-2px);box-shadow:none}
 
-    .faq-item {
-      background: white;
-      padding: 24px 28px;
-      border-radius: 8px;
-      margin-bottom: 12px;
-      box-shadow: 0 1px 4px rgba(26,35,64,0.04);
-    }
-    .faq-item h3 {
-      font-size: 17px;
-      margin-bottom: 8px;
-      color: #1a2340;
-    }
-    .faq-item p { color: #4a5578; font-size: 15px; }
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:6px}
 
-    .contact-section {
-      background: #1a2340;
-      color: white;
-      padding: 70px 0;
-      text-align: center;
-    }
-    .contact-section h2 { color: white; margin-bottom: 16px; }
-    .contact-section > .container > p {
-      max-width: 600px;
-      margin: 0 auto 32px;
-      opacity: 0.9;
-    }
-    .form-wrap {
-      max-width: 620px;
-      margin: 0 auto;
-      background: white;
-      border-radius: 10px;
-      overflow: hidden;
-      min-height: 640px;
-    }
-    .form-wrap iframe {
-      width: 100%;
-      border: none;
-      display: block;
-    }
-    .contact-footer-note {
-      margin-top: 20px;
-      font-size: 14px;
-      opacity: 0.8;
-    }
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,241,.82);
+  backdrop-filter:saturate(140%) blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s,background .3s;
+}
+header.scrolled{border-bottom-color:var(--line);background:rgba(244,246,241,.94)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.brand .glyph{
+  width:34px;height:34px;border-radius:9px;flex:none;
+  background:var(--ink);position:relative;overflow:hidden;box-shadow:var(--shadow-sm);
+}
+.brand .glyph::before,.brand .glyph::after{content:"";position:absolute;border-radius:2px;background:var(--brass)}
+.brand .glyph::before{left:8px;top:8px;width:8px;height:18px;opacity:.9}
+.brand .glyph::after{left:19px;top:12px;width:8px;height:14px;background:#EAF3EF;opacity:.85}
+.brand b{font-family:"Archivo";font-weight:800;font-size:18px;letter-spacing:-.02em}
+.brand span{font-family:"Archivo";font-weight:600;color:var(--moss)}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{font-size:14.5px;font-weight:500;color:var(--muted);text-decoration:none;transition:color .15s}
+.nav-links a:hover{color:var(--ink)}
+.nav-cta{display:flex;align-items:center;gap:14px}
+@media(max-width:860px){.nav-links{display:none}.nav-cta .btn-ghost{display:none}}
 
-    footer {
-      background: #0f172e;
-      color: #94a3c8;
-      padding: 30px 0;
-      text-align: center;
-      font-size: 14px;
-    }
-    footer a { color: #94a3c8; text-decoration: none; margin: 0 8px; }
+.hero{position:relative;padding:64px 0 40px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero-copy .eyebrow{margin-bottom:22px;display:flex;align-items:center;gap:10px}
+.hero-copy .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--brass);box-shadow:0 0 0 4px rgba(230,164,23,.18)}
+.hero h1{font-size:clamp(38px,5.4vw,62px);font-weight:800;margin-bottom:22px}
+.hero h1 .u{position:relative;white-space:nowrap;color:var(--pine)}
+.hero h1 .u::after{
+  content:"";position:absolute;left:-2px;right:-2px;bottom:.08em;height:.34em;
+  background:linear-gradient(90deg,rgba(230,164,23,.5),rgba(230,164,23,.28));
+  z-index:-1;border-radius:3px;transform:skewX(-9deg);
+}
+.hero .lede{font-size:19px;color:var(--muted);max-width:520px;margin-bottom:30px}
+.hero .lede b{color:var(--ink);font-weight:600}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-assur{display:flex;flex-wrap:wrap;gap:18px 26px}
+.hero-assur .item{display:flex;align-items:center;gap:9px;font-size:14px;color:var(--muted)}
+.hero-assur .ck{width:19px;height:19px;flex:none;border-radius:50%;background:rgba(47,158,107,.14);display:grid;place-items:center;color:var(--ok)}
+.hero-assur .ck svg{width:11px;height:11px}
 
-    @media (max-width: 768px) {
-      h1 { font-size: 34px; }
-      h2 { font-size: 26px; }
-      .steps { grid-template-columns: 1fr; }
-      .stats-grid { grid-template-columns: 1fr; gap: 20px; }
-      .stat-num { font-size: 30px; }
-      .hero { padding: 50px 0 40px; }
-      section { padding: 50px 0; }
-    }
-  </style>
+.stage{position:relative;justify-self:center;width:100%;max-width:400px}
+.stage-halo{position:absolute;inset:-40px -30px;z-index:0;background:radial-gradient(60% 55% at 55% 40%,rgba(47,107,84,.18),transparent 70%);filter:blur(6px)}
+.phone{position:relative;z-index:2;background:var(--ink);border-radius:34px;padding:12px;box-shadow:var(--shadow-lg)}
+.phone-screen{background:#0B211C;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+.phone-bar{display:flex;align-items:center;justify-content:space-between;padding:12px 18px 10px;color:rgba(255,255,255,.55);font-family:"IBM Plex Mono";font-size:11px;letter-spacing:.02em}
+.phone-bar .sig{display:flex;gap:3px;align-items:flex-end}
+.phone-bar .sig i{width:3px;border-radius:1px;background:rgba(255,255,255,.5)}
+.phone-app{background:linear-gradient(180deg,#123E32,#0E2A24);padding:14px 16px 10px;border-top:1px solid rgba(255,255,255,.05)}
+.app-head{display:flex;align-items:center;gap:11px}
+.app-av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--brass);color:var(--ink);display:grid;place-items:center;font-family:"Archivo";font-weight:800;font-size:16px}
+.app-name{color:#EAF3EF;font-weight:600;font-size:14px;line-height:1.2}
+.app-sub{color:rgba(234,243,239,.5);font-family:"IBM Plex Mono";font-size:11px}
+.thread{padding:16px 16px 18px;background:#0B211C;min-height:288px}
+.bubble{
+  background:#153B31;border:1px solid rgba(255,255,255,.06);
+  border-radius:16px 16px 16px 5px;padding:14px 15px;max-width:290px;
+  box-shadow:0 8px 24px rgba(0,0,0,.28);
+  opacity:0;transform:translateY(14px) scale(.985);
+}
+.bubble.in{animation:pop .5s cubic-bezier(.2,.8,.3,1) forwards}
+@keyframes pop{to{opacity:1;transform:none}}
+.bub-tag{display:inline-flex;align-items:center;gap:7px;font-family:"IBM Plex Mono";font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--brass);margin-bottom:11px;font-weight:500}
+.bub-tag .ping{width:7px;height:7px;border-radius:50%;background:var(--brass);position:relative}
+.bub-tag .ping::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1.5px solid rgba(230,164,23,.5);animation:ping 1.8s ease-out infinite}
+@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+.lead-row{display:grid;grid-template-columns:78px 1fr;gap:4px 10px;padding:7px 0;border-top:1px solid rgba(255,255,255,.06)}
+.lead-row:first-of-type{border-top:none;padding-top:2px}
+.lead-row .k{font-family:"IBM Plex Mono";font-size:11px;color:rgba(234,243,239,.5);align-self:center}
+.lead-row .v{color:#EAF3EF;font-size:14px;font-weight:500}
+.lead-row .v.mono{font-family:"IBM Plex Mono";font-size:13px}
+.lead-cta{margin-top:13px;display:flex;gap:8px}
+.lead-cta .mini{flex:1;text-align:center;font-family:"Archivo";font-weight:700;font-size:12.5px;padding:9px;border-radius:9px;background:var(--brass);color:var(--ink);border:none;cursor:default}
+.lead-cta .mini.alt{background:rgba(255,255,255,.08);color:#EAF3EF;border:1px solid rgba(255,255,255,.1)}
+.bub-time{text-align:right;font-family:"IBM Plex Mono";font-size:10px;color:rgba(234,243,239,.4);margin-top:9px}
+
+.ticker{position:relative;z-index:2;margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:100px;padding:9px 8px 9px 16px;display:flex;align-items:center;gap:12px;box-shadow:var(--shadow-sm);overflow:hidden}
+.ticker .lbl{font-family:"IBM Plex Mono";font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-soft);flex:none;display:flex;align-items:center;gap:7px}
+.ticker .live{width:7px;height:7px;border-radius:50%;background:var(--ok);animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35}}
+.ticker-vp{flex:1;overflow:hidden;height:18px;position:relative;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.ticker-track{display:flex;gap:26px;position:absolute;left:0;top:0;white-space:nowrap;animation:roll 22s linear infinite}
+.ticker-track span{font-family:"IBM Plex Mono";font-size:12px;color:var(--muted);display:inline-flex;align-items:center;gap:8px}
+.ticker-track span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--brass);flex:none}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+@media(max-width:920px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero{padding:44px 0 30px}
+  .stage{max-width:360px}
+  .hero .lede{max-width:none}
+}
+
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card)}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:26px 28px;border-left:1px solid var(--line)}
+.fact:first-child{border-left:none}
+.fact .n{font-family:"Archivo";font-weight:800;font-size:30px;color:var(--pine);letter-spacing:-.03em;line-height:1}
+.fact .n em{font-style:normal;color:var(--brass)}
+.fact .l{font-size:13.5px;color:var(--muted);margin-top:8px;max-width:190px}
+@media(max-width:760px){
+  .facts-grid{grid-template-columns:1fr 1fr}
+  .fact{border-top:1px solid var(--line)}
+  .fact:nth-child(-n+2){border-top:none}
+  .fact:nth-child(odd){border-left:none}
+}
+
+section.blk{padding:96px 0}
+.sec-head{max-width:640px;margin-bottom:52px}
+.sec-head .eyebrow{margin-bottom:16px;display:block}
+.sec-head h2{font-size:clamp(29px,3.8vw,42px);font-weight:800;margin-bottom:14px}
+.sec-head p{font-size:17px;color:var(--muted)}
+@media(max-width:640px){section.blk{padding:70px 0}}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:30px 28px;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:transparent}
+.step .idx{font-family:"IBM Plex Mono";font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--brass)}
+.step .ic{width:52px;height:52px;border-radius:14px;margin:18px 0;background:rgba(47,107,84,.1);display:grid;place-items:center;color:var(--pine);transition:.2s}
+.step:hover .ic{background:var(--pine);color:#fff}
+.step .ic svg{width:26px;height:26px}
+.step h3{font-size:20px;font-weight:700;margin-bottom:9px}
+.step p{font-size:15px;color:var(--muted)}
+.step .rail{position:absolute;right:-18px;top:-18px;font-family:"Archivo";font-weight:800;font-size:120px;color:rgba(14,42,36,.03);line-height:1;user-select:none}
+@media(max-width:840px){.steps{grid-template-columns:1fr}}
+
+.calc-sec{background:var(--ink);color:#EAF3EF}
+.calc-sec .eyebrow{color:var(--brass)}
+.calc-sec .sec-head h2{color:#fff}
+.calc-sec .sec-head p{color:rgba(234,243,239,.62)}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:0;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-lg);overflow:hidden}
+.calc-in{padding:38px 40px}
+.calc-field{margin-bottom:30px}
+.calc-field:last-child{margin-bottom:0}
+.calc-field .row{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+.calc-field label{font-size:14.5px;font-weight:500;color:rgba(234,243,239,.85)}
+.calc-field .val{font-family:"Archivo";font-weight:800;font-size:22px;color:var(--brass);letter-spacing:-.02em}
+.calc-field .val small{font-family:"IBM Plex Sans";font-weight:500;font-size:13px;color:rgba(234,243,239,.5);margin-left:2px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:5px;border-radius:100px;background:rgba(255,255,255,.14);outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--brass);border:4px solid var(--ink);box-shadow:0 3px 10px rgba(0,0,0,.4);cursor:grab;transition:transform .12s}
+input[type=range]::-webkit-slider-thumb:active{cursor:grabbing;transform:scale(1.12)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--brass);border:4px solid var(--ink);box-shadow:0 3px 10px rgba(0,0,0,.4);cursor:grab}
+.calc-scale{display:flex;justify-content:space-between;margin-top:9px;font-family:"IBM Plex Mono";font-size:11px;color:rgba(234,243,239,.4)}
+.calc-out{padding:38px 40px;background:linear-gradient(180deg,rgba(47,107,84,.14),rgba(47,107,84,.06));border-left:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column}
+.out-lead{font-family:"IBM Plex Mono";font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(234,243,239,.55);margin-bottom:6px}
+.out-profit{font-family:"Archivo";font-weight:800;font-size:clamp(40px,6vw,58px);color:#fff;letter-spacing:-.03em;line-height:1}
+.out-profit .chf{color:var(--brass);font-size:.5em;vertical-align:top;margin-right:4px}
+.out-note{font-size:13.5px;color:rgba(234,243,239,.55);margin-top:8px}
+.out-break{margin-top:auto;padding-top:26px;border-top:1px solid rgba(255,255,255,.1);display:grid;gap:12px}
+.out-row{display:flex;align-items:center;justify-content:space-between;font-size:14.5px}
+.out-row .k{color:rgba(234,243,239,.7);display:flex;align-items:center;gap:9px}
+.out-row .k .sq{width:9px;height:9px;border-radius:2px;flex:none}
+.out-row .v{font-family:"IBM Plex Mono";font-weight:500;color:#EAF3EF}
+.out-row.roi .v{color:var(--brass);font-weight:600}
+.calc-foot{margin-top:26px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.calc-disc{font-size:12.5px;color:rgba(234,243,239,.45);max-width:420px}
+@media(max-width:820px){.calc{grid-template-columns:1fr}.calc-out{border-left:none;border-top:1px solid rgba(255,255,255,.1)}}
+
+.offer-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch}
+.offer-card{background:var(--card);border:1.5px solid var(--brass);border-radius:var(--r-lg);padding:40px;position:relative;box-shadow:var(--shadow-md)}
+.offer-badge{position:absolute;top:-13px;left:40px;background:var(--brass);color:var(--ink);font-family:"Archivo";font-weight:700;font-size:12px;letter-spacing:.02em;padding:6px 14px;border-radius:100px;box-shadow:0 6px 16px rgba(230,164,23,.3)}
+.price-line{display:flex;align-items:flex-end;gap:16px;margin:6px 0 4px}
+.price-free{font-family:"Archivo";font-weight:800;font-size:56px;color:var(--pine);letter-spacing:-.03em;line-height:.9}
+.price-then{color:var(--muted);font-size:15px;padding-bottom:8px}
+.price-then b{color:var(--ink);font-family:"IBM Plex Mono";font-weight:600}
+.offer-sub{color:var(--muted);font-size:15.5px;margin:16px 0 26px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+.incl{display:grid;gap:14px;margin-bottom:30px}
+.incl li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;list-style:none}
+.incl .ck{width:22px;height:22px;flex:none;border-radius:7px;margin-top:1px;background:rgba(47,158,107,.13);display:grid;place-items:center;color:var(--ok)}
+.incl .ck svg{width:12px;height:12px}
+.incl b{font-weight:600}
+.offer-side{background:var(--pine);color:#EAF3EF;border-radius:var(--r-lg);padding:38px 34px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.offer-side::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(230,164,23,.22),transparent 70%)}
+.offer-side .eyebrow{color:var(--brass);margin-bottom:18px}
+.offer-side blockquote{font-family:"Archivo";font-weight:600;font-size:22px;line-height:1.35;letter-spacing:-.01em;position:relative;z-index:1}
+.offer-side .attr{margin-top:22px;display:flex;align-items:center;gap:12px;position:relative;z-index:1}
+.offer-side .attr .a-av{width:42px;height:42px;border-radius:50%;background:var(--brass);color:var(--ink);display:grid;place-items:center;font-family:"Archivo";font-weight:800;flex:none}
+.offer-side .attr .a-name{font-weight:600;font-size:14.5px}
+.offer-side .attr .a-role{font-size:13px;color:rgba(234,243,239,.6)}
+@media(max-width:840px){.offer-wrap{grid-template-columns:1fr}}
+
+.cmp{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:var(--card)}
+.cmp-col{padding:30px 28px;border-left:1px solid var(--line)}
+.cmp-col:first-child{border-left:none}
+.cmp-col.me{background:linear-gradient(180deg,rgba(230,164,23,.09),rgba(230,164,23,.02))}
+.cmp-col h4{font-family:"Archivo";font-weight:700;font-size:16px;margin-bottom:4px}
+.cmp-col .tag{font-family:"IBM Plex Mono";font-size:11px;color:var(--muted-soft);letter-spacing:.05em;text-transform:uppercase}
+.cmp-col.me .tag{color:var(--brass-deep)}
+.cmp-list{margin-top:20px;display:grid;gap:13px}
+.cmp-list div{display:flex;gap:10px;font-size:14px;color:var(--muted);align-items:flex-start}
+.cmp-list .mk{width:17px;height:17px;flex:none;margin-top:1px;border-radius:50%;display:grid;place-items:center}
+.cmp-list .mk.y{background:rgba(47,158,107,.14);color:var(--ok)}
+.cmp-list .mk.n{background:rgba(14,42,36,.06);color:var(--muted-soft)}
+.cmp-list .mk svg{width:9px;height:9px}
+.cmp-col.me .cmp-list div{color:var(--ink)}
+@media(max-width:760px){.cmp{grid-template-columns:1fr}.cmp-col{border-left:none;border-top:1px solid var(--line)}.cmp-col:first-child{border-top:none}}
+
+.faq{max-width:820px;margin:0 auto}
+.q{border-bottom:1px solid var(--line)}
+.q:first-child{border-top:1px solid var(--line)}
+.q button{width:100%;background:none;border:none;cursor:pointer;text-align:left;padding:24px 0;display:flex;align-items:center;justify-content:space-between;gap:20px;font-family:"Archivo";font-weight:600;font-size:18.5px;color:var(--ink);letter-spacing:-.01em}
+.q .pm{width:30px;height:30px;flex:none;border-radius:50%;border:1.5px solid var(--line-strong);display:grid;place-items:center;position:relative;transition:.2s}
+.q button:hover .pm{border-color:var(--pine);background:rgba(47,107,84,.06)}
+.q .pm::before,.q .pm::after{content:"";position:absolute;background:var(--pine);border-radius:2px;transition:.25s}
+.q .pm::before{width:12px;height:2px}
+.q .pm::after{width:2px;height:12px}
+.q[data-open="true"] .pm{background:var(--pine);border-color:var(--pine)}
+.q[data-open="true"] .pm::before,.q[data-open="true"] .pm::after{background:#fff}
+.q[data-open="true"] .pm::after{transform:scaleY(0)}
+.q .ans{overflow:hidden;max-height:0;transition:max-height .32s ease}
+.q .ans p{padding:0 0 24px;color:var(--muted);font-size:16px;max-width:680px}
+
+.contact{background:var(--ink);color:#EAF3EF}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.contact .eyebrow{color:var(--brass);margin-bottom:16px;display:block}
+.contact h2{font-family:"Archivo";font-weight:800;font-size:clamp(30px,4vw,44px);color:#fff;margin-bottom:16px;line-height:1.06}
+.contact .lede{font-size:17px;color:rgba(234,243,239,.66);margin-bottom:30px}
+.contact-points{display:grid;gap:16px}
+.cp{display:flex;gap:13px;align-items:flex-start}
+.cp .ck{width:24px;height:24px;flex:none;border-radius:8px;background:rgba(230,164,23,.16);color:var(--brass);display:grid;place-items:center;margin-top:1px}
+.cp .ck svg{width:13px;height:13px}
+.cp .t{font-size:15px}
+.cp .t b{color:#fff;font-weight:600}
+.cp .t span{color:rgba(234,243,239,.6);display:block;font-size:13.5px}
+.form-shell{background:var(--card);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-lg);min-height:600px}
+.form-shell iframe{width:100%;border:none;display:block;min-height:600px}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr;gap:40px}}
+
+footer{background:var(--paper);border-top:1px solid var(--line);padding:44px 0 40px}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot-left{display:flex;align-items:center;gap:11px}
+.foot-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.foot-nav a{font-size:13.5px;color:var(--muted);text-decoration:none;padding:6px 0}
+.foot-nav a:hover{color:var(--ink)}
+.foot-sep{width:4px;height:4px;border-radius:50%;background:var(--line-strong)}
+.foot-meta{font-size:12.5px;color:var(--muted-soft);margin-top:20px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.3,1)}
+.rv.on{opacity:1;transform:none}
+
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+  .bubble{opacity:1;transform:none}
+}
+</style>
 </head>
 <body>
 
-<header>
-  <div class="container">
-    <div class="logo">LeadReinigung.ch</div>
-    <a href="#kontakt" class="btn">Gratis-Lead anfragen</a>
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="LeadReinigung Startseite">
+      <span class="glyph" aria-hidden="true"></span>
+      <span><b>Lead</b><span>Reinigung</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="#ablauf">Ablauf</a>
+      <a href="#rechner">Rechner</a>
+      <a href="#angebot">Angebot</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#kontakt" class="btn btn-ghost">Anmelden</a>
+      <a href="#kontakt" class="btn">Gratis-Lead sichern <span class="arw" aria-hidden="true">→</span></a>
+    </div>
   </div>
 </header>
 
-<section class="hero">
-  <div class="container">
-    <span class="tag">Abgabereinigung · Kanton Zürich · Pay per Lead</span>
-    <h1>Ihr erster Lead ist gratis.<br>Kein Abo. Kein Risiko.</h1>
-    <p class="subhead">
-      Wir schalten Google-Werbung für Abgabereinigungen im Kanton Zürich und senden qualifizierte Anfragen direkt auf Ihr WhatsApp. <strong>Der erste Lead ist komplett gratis.</strong> Überzeugt Sie die Qualität, zahlen Sie danach CHF 25 pro Lead – nichts sonst.
-    </p>
-    <div class="cta-row">
-      <a href="#kontakt" class="btn">Jetzt Gratis-Lead sichern →</a>
-      <a href="#so-funktioniert" class="btn btn-secondary">So funktioniert es</a>
-    </div>
-    <div class="checkmarks">
-      <span>Nur Kanton Zürich</span>
-      <span>Kein Vertrag, keine Fixkosten</span>
-      <span>Start innert 48 Stunden</span>
-    </div>
-  </div>
-</section>
+<main id="top">
 
-<section class="stats">
-  <div class="container">
-    <div class="stats-grid">
-      <div>
-        <span class="stat-num">Gratis</span>
-        <span class="stat-label">Erster Lead – zum Testen</span>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot" aria-hidden="true"></span> Endreinigung — Kanton Zürich</div>
+        <h1>Neue Endreinigungs-Aufträge, <span class="u">ohne selbst zu werben</span>.</h1>
+        <p class="lede">Wir schalten die Google-Werbung. Sie bekommen die fertige Anfrage mit Umzugsdatum, Adresse und Zimmerzahl <b>exklusiv auf Ihr Handy</b>. Der erste Lead ist gratis.</p>
+        <div class="hero-actions">
+          <a href="#kontakt" class="btn">Gratis-Lead sichern <span class="arw" aria-hidden="true">→</span></a>
+          <a href="#ablauf" class="btn btn-ghost">So funktioniert es</a>
+        </div>
+        <div class="hero-assur">
+          <div class="item"><span class="ck" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Immer nur eine Firma pro Lead</div>
+          <div class="item"><span class="ck" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Kein Abo, kein Vertrag</div>
+          <div class="item"><span class="ck" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Nicht erreichbar? Lead-Ersatz gratis</div>
+        </div>
       </div>
-      <div>
-        <span class="stat-num">CHF 25</span>
-        <span class="stat-label">Pro qualifiziertem Lead danach</span>
-      </div>
-      <div>
-        <span class="stat-num">Ø 2–4</span>
-        <span class="stat-label">Leads pro Tag möglich</span>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section id="so-funktioniert">
-  <div class="container">
-    <span class="section-tag">So funktioniert es</span>
-    <h2>Von der Google-Suche zu Ihrem Auftrag – in 3 Schritten</h2>
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">01</div>
-        <h3>Wir schalten die Werbung</h3>
-        <p>Google Ads auf hochintentionale Suchbegriffe wie «Abgabereinigung Zürich». Die Leute haben einen Kündigungstermin und müssen handeln – keine kalten Kontakte.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">02</div>
-        <h3>Anfrage kommt rein</h3>
-        <p>Jeder Lead enthält Name, Telefonnummer, fixes Umzugsdatum, PLZ und Zimmerzahl. Unvollständige Anfragen aussortiert – Sie erhalten nur Qualität.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">03</div>
-        <h3>Lead direkt auf Ihr WhatsApp</h3>
-        <p>Innert Sekunden auf Ihrem Handy. Sie rufen an, stellen die Offerte, gewinnen den Auftrag. Ø Auftragswert: CHF 400–700.</p>
-      </div>
-    </div>
-  </div>
-</section>
+      <div class="stage">
+        <div class="stage-halo" aria-hidden="true"></div>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-bar">
+              <span>9:41</span>
+              <span class="sig" aria-hidden="true"><i style="height:6px"></i><i style="height:9px"></i><i style="height:12px"></i><i style="height:15px"></i></span>
+            </div>
+            <div class="phone-app">
+              <div class="app-head">
+                <div class="app-av" aria-hidden="true">LR</div>
+                <div>
+                  <div class="app-name">LeadReinigung</div>
+                  <div class="app-sub">WhatsApp Business</div>
+                </div>
+              </div>
+            </div>
+            <div class="thread">
+              <div class="bubble" id="leadBubble">
+                <div class="bub-tag"><span class="ping" aria-hidden="true"></span> Neuer Lead</div>
+                <div class="lead-row"><span class="k">Name</span><span class="v">Maria K.</span></div>
+                <div class="lead-row"><span class="k">Telefon</span><span class="v mono">079 xxx xx xx</span></div>
+                <div class="lead-row"><span class="k">Umzug</span><span class="v mono">30.09.2026</span></div>
+                <div class="lead-row"><span class="k">Adresse</span><span class="v">8004 Zürich</span></div>
+                <div class="lead-row"><span class="k">Zimmer</span><span class="v mono">3.5</span></div>
+                <div class="lead-cta">
+                  <span class="mini">Anrufen</span>
+                  <span class="mini alt">Details</span>
+                </div>
+                <div class="bub-time">Zugestellt — jetzt gerade</div>
+              </div>
+            </div>
+          </div>
+        </div>
 
-<section class="alt">
-  <div class="container">
-    <span class="section-tag">Das Angebot</span>
-    <h2>Ein gratis Lead. Danach entscheiden Sie.</h2>
-    <div class="offer-box">
-      <p class="price-sub">Erster Lead:</p>
-      <div class="price">CHF 0</div>
-      <p class="price-sub">Danach: CHF 25 pro qualifiziertem Lead. Kein Abo.</p>
-      <ul>
-        <li>Name, Telefon, Umzugsdatum – vollständig geprüft</li>
-        <li>PLZ + Zimmerzahl inklusive</li>
-        <li>Lead-Ersatz, wenn niemand erreichbar</li>
-        <li>Keine Vertragsbindung, jederzeit pausierbar</li>
-        <li>Wöchentliche Sammelrechnung (TWINT oder Banküberweisung)</li>
-      </ul>
-      <a href="#kontakt" class="btn">Gratis-Lead anfragen →</a>
+        <div class="ticker" aria-hidden="true">
+          <span class="lbl"><span class="live"></span> Live</span>
+          <div class="ticker-vp">
+            <div class="ticker-track">
+              <span>8006 Zürich, 4.5 Zi, Umzug 30.09</span>
+              <span>8400 Winterthur, 2.5 Zi, 15.08</span>
+              <span>8302 Kloten, 3.5 Zi, 30.09</span>
+              <span>8055 Zürich, 3.5 Zi, 01.10</span>
+              <span>8600 Dübendorf, 4.5 Zi, 30.09</span>
+              <span>8006 Zürich, 4.5 Zi, Umzug 30.09</span>
+              <span>8400 Winterthur, 2.5 Zi, 15.08</span>
+              <span>8302 Kloten, 3.5 Zi, 30.09</span>
+              <span>8055 Zürich, 3.5 Zi, 01.10</span>
+              <span>8600 Dübendorf, 4.5 Zi, 30.09</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section>
-  <div class="container">
-    <span class="section-tag">Häufige Fragen</span>
-    <h2>Was Reinigungsfirmen uns fragen</h2>
-    <div style="max-width: 780px; margin: 0 auto;">
-      <div class="faq-item">
-        <h3>Wirklich gratis – wo ist der Haken?</h3>
-        <p>Kein Haken. Wir wollen, dass Sie die Qualität ohne Risiko testen können. Der erste Lead ist geschenkt. Gefällt er Ihnen nicht, hören wir auf. Gefällt er Ihnen, zahlen Sie ab dem zweiten Lead CHF 25 pro Anfrage.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Was, wenn ein Lead nichts taugt?</h3>
-        <p>Erreichen Sie eine Person innert 48 Stunden trotz mehrerer Versuche nicht, ersetzen wir den Lead kostenlos. Falsche Nummern werden nie verrechnet.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Bekommen andere Firmen dieselben Leads?</h3>
-        <p>Nein. Jeder Lead geht exklusiv an eine Firma. Keine geteilten Anfragen, kein Bieterwettkampf wie auf Vergleichsportalen.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Gibt es eine Vertragsbindung?</h3>
-        <p>Nein. Kein Abo, keine Mindestabnahme. Sie entscheiden von Woche zu Woche, ob und wie viele Leads Sie wollen.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Wie schnell kommt der erste Lead?</h3>
-        <p>Nach Ihrer Anfrage aktivieren wir die Kampagne innert 48 Stunden. Erste Leads treffen in der Regel innerhalb der ersten 2–3 Tage ein.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Wie bezahle ich (ab Lead 2)?</h3>
-        <p>Wöchentliche Sammelrechnung per E-Mail. TWINT oder Banküberweisung. Sie zahlen nur die tatsächlich gelieferten und angenommenen Leads.</p>
-      </div>
+  <div class="facts">
+    <div class="wrap facts-grid">
+      <div class="fact"><div class="n"><em>CHF 0</em></div><div class="l">Erster Lead, komplett zum Testen</div></div>
+      <div class="fact"><div class="n">1 Firma</div><div class="l">pro Anfrage — nie geteilt, immer exklusiv</div></div>
+      <div class="fact"><div class="n">Echtzeit</div><div class="l">Lead landet direkt auf Ihrem WhatsApp</div></div>
+      <div class="fact"><div class="n">CHF 700</div><div class="l">Ø Umsatz einer 3.5-Zimmer-Endreinigung</div></div>
     </div>
   </div>
-</section>
 
-<section id="kontakt" class="contact-section">
-  <div class="container">
-    <span class="section-tag" style="color: #ff6b1a;">Gratis-Lead anfragen</span>
-    <h2>Bereit für Ihren ersten Lead – gratis?</h2>
-    <p>Tragen Sie sich ein – wir melden uns innert 24 Stunden mit den Details zum Gratis-Lead. Keine Verpflichtung, kein Abo, keine Fixkosten.</p>
-    <div class="form-wrap">
-      <iframe
-        id="JotFormIFrame-261903093471355"
-        title="Gratis-Lead anfragen"
-        allow="geolocation; microphone; camera; fullscreen"
-        src="https://form.jotform.com/261903093471355"
-        frameborder="0"
-        scrolling="no"
-        style="min-width:100%; max-width:100%; height:640px; border:none;">
-      </iframe>
+  <section class="blk" id="ablauf">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">So läuft es ab</span>
+        <h2>Von der Google-Suche bis zu Ihrem Auftrag.</h2>
+        <p>Kein Portal, kein Login, kein Warten. Sie machen nichts ausser den Hörer abnehmen.</p>
+      </div>
+      <div class="steps">
+        <div class="step rv">
+          <span class="rail" aria-hidden="true">1</span>
+          <div class="idx">SCHRITT 01</div>
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>Wir schalten die Werbung</h3>
+          <p>Google Ads auf Suchbegriffe wie «Endreinigung Zürich». Die Leute haben einen Kündigungstermin und müssen handeln — keine kalten Kontakte.</p>
+        </div>
+        <div class="step rv">
+          <span class="rail" aria-hidden="true">2</span>
+          <div class="idx">SCHRITT 02</div>
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v10a2 2 0 01-2 2H6a2 2 0 01-2-2V6z" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+          <h3>Die Anfrage wird geprüft</h3>
+          <p>Jeder Lead enthält Name, Telefon, fixes Umzugsdatum, PLZ und Zimmerzahl. Unvollständige Anfragen sortieren wir aus, bevor sie Sie erreichen.</p>
+        </div>
+        <div class="step rv">
+          <span class="rail" aria-hidden="true">3</span>
+          <div class="idx">SCHRITT 03</div>
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="7" y="3" width="10" height="18" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>Lead direkt aufs Handy</h3>
+          <p>Sekunden später auf Ihrem WhatsApp. Sie rufen an, stellen die Offerte und gewinnen den Auftrag. Idealerweise innert zwei Stunden.</p>
+        </div>
+      </div>
     </div>
-    <p class="contact-footer-note">Kein Abo · Keine Fixkosten · Antwort innert 24h</p>
-  </div>
-</section>
+  </section>
+
+  <section class="blk calc-sec" id="rechner">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">Rechnet sich das?</span>
+        <h2>Rechnen Sie selbst nach.</h2>
+        <p>Bewegen Sie die Regler auf Ihre Zahlen. Der erste Lead ist gratis — hier sehen Sie einen typischen Monat danach.</p>
+      </div>
+
+      <div class="calc rv">
+        <div class="calc-in">
+          <div class="calc-field">
+            <div class="row">
+              <label for="r-leads">Leads pro Monat</label>
+              <div class="val"><span id="v-leads">10</span></div>
+            </div>
+            <input type="range" id="r-leads" min="4" max="40" step="1" value="10" aria-describedby="v-leads">
+            <div class="calc-scale"><span>4</span><span>40</span></div>
+          </div>
+
+          <div class="calc-field">
+            <div class="row">
+              <label for="r-rate">Ihre Abschlussquote</label>
+              <div class="val"><span id="v-rate">30</span><small>%</small></div>
+            </div>
+            <input type="range" id="r-rate" min="10" max="60" step="5" value="30" aria-describedby="v-rate">
+            <div class="calc-scale"><span>10%</span><span>60%</span></div>
+          </div>
+
+          <div class="calc-field">
+            <div class="row">
+              <label for="r-value">Ø Auftragswert</label>
+              <div class="val">CHF <span id="v-value">700</span></div>
+            </div>
+            <input type="range" id="r-value" min="400" max="1200" step="50" value="700" aria-describedby="v-value">
+            <div class="calc-scale"><span>CHF 400</span><span>CHF 1'200</span></div>
+          </div>
+        </div>
+
+        <div class="calc-out">
+          <div class="out-lead">Ihr Gewinn pro Monat</div>
+          <div class="out-profit"><span class="chf">CHF</span><span id="o-profit">1'750</span></div>
+          <div class="out-note">nach Abzug der Lead-Kosten</div>
+
+          <div class="out-break">
+            <div class="out-row"><span class="k"><span class="sq" style="background:var(--pine)"></span>Aufträge</span><span class="v"><span id="o-jobs">3</span> pro Monat</span></div>
+            <div class="out-row"><span class="k"><span class="sq" style="background:var(--moss)"></span>Umsatz</span><span class="v">CHF <span id="o-rev">2'100</span></span></div>
+            <div class="out-row"><span class="k"><span class="sq" style="background:rgba(234,243,239,.4)"></span>Lead-Kosten</span><span class="v">CHF <span id="o-cost">350</span></span></div>
+            <div class="out-row roi"><span class="k"><span class="sq" style="background:var(--brass)"></span>Return</span><span class="v"><span id="o-roi">6,0</span>×</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-foot rv">
+        <a href="#kontakt" class="btn">Gratis-Lead sichern <span class="arw" aria-hidden="true">→</span></a>
+        <p class="calc-disc">Beispielrechnung zur Orientierung, keine Garantie. Lead-Preis CHF 35 pro qualifizierte Anfrage, erster Lead gratis.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" id="angebot">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">Das Angebot</span>
+        <h2>Ein Preis. Kein Kleingedrucktes.</h2>
+        <p>Testen Sie ohne Risiko. Überzeugt die Qualität, machen wir weiter. Wenn nicht, hören wir auf.</p>
+      </div>
+
+      <div class="offer-wrap rv">
+        <div class="offer-card">
+          <span class="offer-badge">Erster Lead gratis</span>
+          <div class="price-line">
+            <div class="price-free">CHF 0</div>
+            <div class="price-then">danach<br><b>CHF 35</b> pro Lead</div>
+          </div>
+          <p class="offer-sub">Kein Abo, keine Mindestabnahme, jederzeit stoppbar. Sie zahlen erst ab dem zweiten Lead — und nur für Anfragen, die alle Angaben enthalten.</p>
+          <ul class="incl">
+            <li><span class="ck" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Vollständige Anfrage:</b> Name, Telefon, Umzugsdatum, PLZ und Zimmerzahl</span></li>
+            <li><span class="ck" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Exklusiv an Sie:</b> jeder Lead geht an genau eine Firma, kein Bieterwettkampf</span></li>
+            <li><span class="ck" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Lead-Ersatz:</b> niemanden innert 48 Std erreicht? Der Lead wird gratis ersetzt</span></li>
+            <li><span class="ck" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Wöchentliche Rechnung:</b> per Mail, TWINT oder Banküberweisung</span></li>
+          </ul>
+          <a href="#kontakt" class="btn">Jetzt Gratis-Lead anfragen <span class="arw" aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="offer-side">
+          <span class="eyebrow">Warum gratis testen?</span>
+          <blockquote>«Sie würden einer neuen Firma nicht Geld im Voraus zahlen. Müssen Sie auch nicht. Der erste Lead ist geschenkt — Sie sehen die Qualität, bevor Sie einen Franken zahlen.»</blockquote>
+          <div class="attr">
+            <div class="a-av" aria-hidden="true">RD</div>
+            <div>
+              <div class="a-name">Robin Düblin</div>
+              <div class="a-role">LeadReinigung, Kanton Zürich</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">Der Unterschied</span>
+        <h2>Nicht noch ein Vergleichsportal.</h2>
+      </div>
+      <div class="cmp rv">
+        <div class="cmp-col">
+          <h4>Vergleichsportale</h4>
+          <div class="tag">Putzfreunde, Ofri</div>
+          <div class="cmp-list">
+            <div><span class="mk n" aria-hidden="true"><svg viewBox="0 0 10 10" fill="none"><path d="M2 2l6 6M8 2l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>Gleiche Anfrage an drei bis fünf Firmen</div>
+            <div><span class="mk n" aria-hidden="true"><svg viewBox="0 0 10 10" fill="none"><path d="M2 2l6 6M8 2l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>Wer zuerst anruft, gewinnt</div>
+            <div><span class="mk n" aria-hidden="true"><svg viewBox="0 0 10 10" fill="none"><path d="M2 2l6 6M8 2l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>Preisdruck nach unten</div>
+          </div>
+        </div>
+        <div class="cmp-col">
+          <h4>Selbst inserieren</h4>
+          <div class="tag">Eigene Google Ads</div>
+          <div class="cmp-list">
+            <div><span class="mk n" aria-hidden="true"><svg viewBox="0 0 10 10" fill="none"><path d="M2 2l6 6M8 2l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>Rund CHF 40 pro Anfrage plus Setup-Zeit</div>
+            <div><span class="mk n" aria-hidden="true"><svg viewBox="0 0 10 10" fill="none"><path d="M2 2l6 6M8 2l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>Kampagne selbst optimieren</div>
+            <div><span class="mk n" aria-hidden="true"><svg viewBox="0 0 10 10" fill="none"><path d="M2 2l6 6M8 2l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>Budget läuft, ob Anfragen kommen oder nicht</div>
+          </div>
+        </div>
+        <div class="cmp-col me">
+          <h4>LeadReinigung</h4>
+          <div class="tag">Exklusiv, pay per Lead</div>
+          <div class="cmp-list">
+            <div><span class="mk y" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Jeder Lead exklusiv an Ihre Firma</div>
+            <div><span class="mk y" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>CHF 35 pro Lead, erster gratis</div>
+            <div><span class="mk y" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Zahlen nur, wenn ein Lead kommt</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">Häufige Fragen</span>
+        <h2>Was Reinigungsfirmen uns fragen.</h2>
+      </div>
+      <div class="faq rv">
+        <div class="q" data-open="false">
+          <button aria-expanded="false"><span>Wirklich gratis? Wo ist der Haken?</span><span class="pm" aria-hidden="true"></span></button>
+          <div class="ans"><p>Kein Haken. Sie sollen die Qualität ohne Risiko testen. Der erste Lead ist geschenkt. Gefällt er Ihnen nicht, hören wir auf. Gefällt er Ihnen, zahlen Sie ab dem zweiten Lead CHF 35 pro Anfrage.</p></div>
+        </div>
+        <div class="q" data-open="false">
+          <button aria-expanded="false"><span>Bekommen andere Firmen dieselben Leads?</span><span class="pm" aria-hidden="true"></span></button>
+          <div class="ans"><p>Nein. Ein Lead geht an genau eine Firma. Kein geteilter Kontakt, kein Bieterwettkampf wie auf Vergleichsportalen. Sie sind die Einzige, die diese Person anruft.</p></div>
+        </div>
+        <div class="q" data-open="false">
+          <button aria-expanded="false"><span>Was, wenn ich eine Anfrage nicht erreiche?</span><span class="pm" aria-hidden="true"></span></button>
+          <div class="ans"><p>Erreichen Sie eine Person trotz mehrerer Versuche innert 48 Stunden nicht, ersetzen wir den Lead kostenlos. Falsche oder unerreichbare Nummern werden nie verrechnet.</p></div>
+        </div>
+        <div class="q" data-open="false">
+          <button aria-expanded="false"><span>Gibt es eine Vertragsbindung?</span><span class="pm" aria-hidden="true"></span></button>
+          <div class="ans"><p>Keine. Kein Abo, keine Mindestabnahme, keine Laufzeit. Sie entscheiden von Woche zu Woche, ob und wie viele Leads Sie möchten, und können jederzeit pausieren.</p></div>
+        </div>
+        <div class="q" data-open="false">
+          <button aria-expanded="false"><span>Woher kommen die Anfragen?</span><span class="pm" aria-hidden="true"></span></button>
+          <div class="ans"><p>Aus Google Ads auf hochintentionale Suchbegriffe wie «Endreinigung Zürich» oder «Abgabereinigung mit Abnahmegarantie». Die Leute haben einen fixen Kündigungstermin und müssen innert Wochen handeln.</p></div>
+        </div>
+        <div class="q" data-open="false">
+          <button aria-expanded="false"><span>Wie und wann bezahle ich?</span><span class="pm" aria-hidden="true"></span></button>
+          <div class="ans"><p>Sie erhalten eine wöchentliche Sammelrechnung per Mail, zahlbar via TWINT oder Banküberweisung. Verrechnet werden nur die tatsächlich gelieferten und angenommenen Leads.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt">
+    <div class="wrap" style="padding-top:88px;padding-bottom:88px">
+      <div class="contact-grid">
+        <div>
+          <span class="eyebrow">Gratis-Lead anfragen</span>
+          <h2>Ihr erster Lead — auf uns.</h2>
+          <p class="lede">Tragen Sie sich ein. Wir richten die Kampagne für Ihr Gebiet ein und melden uns, sobald der erste qualifizierte Lead reinkommt.</p>
+          <div class="contact-points">
+            <div class="cp"><span class="ck" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M2 7.5L5.5 11L12 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="t"><b>Keine Kosten bis zum ersten Lead</b><span>Sie zahlen nichts, bevor eine Anfrage auf Ihrem Handy liegt.</span></div></div>
+            <div class="cp"><span class="ck" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M2 7.5L5.5 11L12 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="t"><b>Nur eine Firma pro Gebiet</b><span>Wir starten mit ein bis zwei Partnerfirmen im Kanton Zürich.</span></div></div>
+            <div class="cp"><span class="ck" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M2 7.5L5.5 11L12 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="t"><b>Antwort innert 24 Stunden</b><span>Nach Ihrer Anfrage melden wir uns persönlich mit den Details.</span></div></div>
+          </div>
+        </div>
+
+        <div class="form-shell">
+          <iframe
+            id="JotFormIFrame-261903093471355"
+            title="Gratis-Lead anfragen"
+            allow="geolocation; microphone; camera; fullscreen"
+            src="https://form.jotform.com/261903093471355"
+            frameborder="0"
+            scrolling="no"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
 
 <footer>
-  <div class="container">
-    LeadReinigung.ch · Zürich · <a href="mailto:hallo@leadreinigung.ch">hallo@leadreinigung.ch</a> · <a href="#">Impressum</a> · <a href="#">Datenschutz</a>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-left">
+        <span class="brand"><span class="glyph" aria-hidden="true"></span><span><b>Lead</b><span>Reinigung</span></span></span>
+      </div>
+      <nav class="foot-nav" aria-label="Fusszeile">
+        <a href="#ablauf">Ablauf</a><span class="foot-sep" aria-hidden="true"></span>
+        <a href="#rechner">Rechner</a><span class="foot-sep" aria-hidden="true"></span>
+        <a href="#angebot">Angebot</a><span class="foot-sep" aria-hidden="true"></span>
+        <a href="#faq">FAQ</a><span class="foot-sep" aria-hidden="true"></span>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+    <div class="foot-meta">LeadReinigung &nbsp;&mdash;&nbsp; Zürich &nbsp;&mdash;&nbsp; Endreinigungs-Anfragen exklusiv für Reinigungsfirmen im Kanton Zürich</div>
   </div>
 </footer>
 
+<script>
+const hdr=document.getElementById('hdr');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>8),{passive:true});
+
+const io=new IntersectionObserver((es)=>{
+  es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}});
+},{threshold:.14,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const bubble=document.getElementById('leadBubble');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const bio=new IntersectionObserver((es)=>{
+    es.forEach(e=>{if(e.isIntersecting){bubble.classList.remove('in');void bubble.offsetWidth;bubble.classList.add('in')}});
+  },{threshold:.5});
+  bio.observe(bubble);
+}else{bubble.classList.add('in')}
+
+const chf=n=>Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,"'");
+
+const rLeads=document.getElementById('r-leads'),
+      rRate=document.getElementById('r-rate'),
+      rValue=document.getElementById('r-value');
+const LEAD_PRICE=35;
+function calc(){
+  const leads=+rLeads.value, rate=+rRate.value, value=+rValue.value;
+  document.getElementById('v-leads').textContent=leads;
+  document.getElementById('v-rate').textContent=rate;
+  document.getElementById('v-value').textContent=chf(value);
+  const jobs=leads*rate/100;
+  const rev=jobs*value;
+  const cost=leads*LEAD_PRICE;
+  const profit=rev-cost;
+  const roi=cost>0?rev/cost:0;
+  document.getElementById('o-jobs').textContent=(Math.round(jobs*10)/10).toString().replace('.',',');
+  document.getElementById('o-rev').textContent=chf(rev);
+  document.getElementById('o-cost').textContent=chf(cost);
+  document.getElementById('o-profit').textContent=chf(profit);
+  document.getElementById('o-roi').textContent=(Math.round(roi*10)/10).toString().replace('.',',');
+}
+[rLeads,rRate,rValue].forEach(r=>r.addEventListener('input',calc));
+calc();
+
+document.querySelectorAll('.q button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const q=btn.closest('.q'), ans=q.querySelector('.ans');
+    const open=q.dataset.open==='true';
+    q.dataset.open=String(!open);
+    btn.setAttribute('aria-expanded',String(!open));
+    ans.style.maxHeight=open?null:ans.scrollHeight+'px';
+  });
+});
+</script>
+
 <script src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
-<script>window.jotformEmbedHandler("iframe[id='JotFormIFrame-261903093471355']", "https://form.jotform.com")</script>
+<script>window.jotformEmbedHandler("iframe[id='JotFormIFrame-261903093471355']","https://form.jotform.com")</script>
 
 </body>
 </html>
